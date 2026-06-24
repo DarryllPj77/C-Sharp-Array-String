@@ -1,0 +1,14 @@
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\bin\Debug\net10.0\SortArrayProblem3.exe
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\bin\Debug\net10.0\SortArrayProblem3.deps.json
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\bin\Debug\net10.0\SortArrayProblem3.runtimeconfig.json
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\bin\Debug\net10.0\SortArrayProblem3.dll
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\bin\Debug\net10.0\SortArrayProblem3.pdb
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\SortArrayProblem3.GeneratedMSBuildEditorConfig.editorconfig
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\SortArrayProblem3.AssemblyInfoInputs.cache
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\SortArrayProblem3.AssemblyInfo.cs
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\SortArrayProblem3.csproj.CoreCompileInputs.cache
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\SortArrayProblem3.dll
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\refint\SortArrayProblem3.dll
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\SortArrayProblem3.pdb
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\SortArrayProblem3.genruntimeconfig.cache
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\SortArrayProblem3\obj\Debug\net10.0\ref\SortArrayProblem3.dll

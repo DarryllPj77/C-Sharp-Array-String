@@ -1,0 +1,14 @@
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\bin\Debug\net10.0\Introduction to Array.exe
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\bin\Debug\net10.0\Introduction to Array.deps.json
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\bin\Debug\net10.0\Introduction to Array.runtimeconfig.json
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\bin\Debug\net10.0\Introduction to Array.dll
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\bin\Debug\net10.0\Introduction to Array.pdb
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\Introduction to Array.GeneratedMSBuildEditorConfig.editorconfig
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\Introduction to Array.AssemblyInfoInputs.cache
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\Introduction to Array.AssemblyInfo.cs
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\Introduction to Array.csproj.CoreCompileInputs.cache
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\Introduction to Array.dll
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\refint\Introduction to Array.dll
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\Introduction to Array.pdb
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\Introduction to Array.genruntimeconfig.cache
+E:\Darryll pogi\Reviewer for Programming\c# Programming Practices\c-sharp Arrays & Strings\Introduction to Array\obj\Debug\net10.0\ref\Introduction to Array.dll
